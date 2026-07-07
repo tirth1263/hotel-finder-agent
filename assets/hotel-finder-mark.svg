@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Hotel Finder Agent logo">
+  <rect width="240" height="240" rx="36" fill="#172326"/>
+  <path d="M52 190V80c0-11 9-20 20-20h96c11 0 20 9 20 20v110" fill="#ffffff"/>
+  <path d="M72 190V84a4 4 0 0 1 4-4h88a4 4 0 0 1 4 4v106" fill="#e7f5f2"/>
+  <path d="M90 190v-46c0-7 5-12 12-12h36c7 0 12 5 12 12v46" fill="#0f766e"/>
+  <path d="M92 102h24v22H92zM124 102h24v22h-24zM92 134h24v22H92zM124 134h24v22h-24z" fill="#f59e0b"/>
+  <circle cx="166" cy="62" r="30" fill="#ef6f61"/>
+  <path d="M157 62h18M166 53v18" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M34 190h172" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+</svg>
+

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Advanced Hotel Finder Agent</title>
+    <meta
+      name="description"
+      content="AI-powered hotel search and discovery app built with Streamlit, Nebius, and Model Context Protocol tools."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="https://github.com/tirth1263/hotel-finder-agent">
+        <img src="assets/hotel-finder-mark.svg" alt="Hotel Finder Agent logo">
+        <span>Hotel Finder Agent</span>
+      </a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#deploy">Deploy</a>
+        <a href="https://github.com/tirth1263/hotel-finder-agent">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Streamlit + Nebius + MCP</p>
+          <h1>Advanced Hotel Finder Agent</h1>
+          <p class="lead">
+            A polished AI hotel discovery app for natural-language search,
+            structured travel filters, property detail retrieval, and exportable
+            recommendation reports.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="https://github.com/tirth1263/hotel-finder-agent">View Repository</a>
+            <a class="button secondary" href="#deploy">Deployment Options</a>
+          </div>
+        </div>
+        <div class="search-panel" aria-label="Hotel search preview">
+          <div class="field">
+            <span>Destination</span>
+            <strong>Paris, France</strong>
+          </div>
+          <div class="field-grid">
+            <div class="field">
+              <span>Dates</span>
+              <strong>Aug 12-15</strong>
+            </div>
+            <div class="field">
+              <span>Guests</span>
+              <strong>2 adults</strong>
+            </div>
+          </div>
+          <div class="result-row">
+            <strong>Best value</strong>
+            <span>Ranked by price, rating, and location</span>
+          </div>
+          <div class="result-row">
+            <strong>Luxury pick</strong>
+            <span>Amenities, policies, and booking links</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="band">
+        <div class="section-heading">
+          <p class="eyebrow">What it does</p>
+          <h2>Built for real hotel discovery workflows</h2>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <h3>Smart Search</h3>
+            <p>Natural-language hotel queries with quick, advanced, and listing-detail modes.</p>
+          </article>
+          <article>
+            <h3>Precise Filters</h3>
+            <p>Dates, guests, pets, room type, amenities, star rating, and nightly budget.</p>
+          </article>
+          <article>
+            <h3>MCP Data Access</h3>
+            <p>Connects to the OpenBNB Airbnb MCP server for property search and details.</p>
+          </article>
+          <article>
+            <h3>Exportable Results</h3>
+            <p>Session history and JSON exports preserve query parameters and AI responses.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="deploy" class="deploy">
+        <div>
+          <p class="eyebrow">Ready to run</p>
+          <h2>Deploy the Streamlit app anywhere Python and Node.js are supported</h2>
+          <p>
+            The repository includes Streamlit configuration, a Dockerfile, Render blueprint,
+            environment templates, tests, and a public GitHub Pages project site.
+          </p>
+        </div>
+        <pre><code>git clone https://github.com/tirth1263/hotel-finder-agent.git
+cd hotel-finder-agent
+pip install -r requirements.txt
+streamlit run main.py</code></pre>
+      </section>
+    </main>
+  </body>
+</html>
